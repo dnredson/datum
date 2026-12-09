@@ -216,7 +216,7 @@ jq -e -s '
   all(.[]; .identity.hardware_fingerprint_id == null and
     .identity.hardware_identity_basis == [] and
     .identity.hardware_identity_confidence == "unknown" and
-    (.identity.os_installation_id | strings | test("^osinst:[0-9a-f]{64}$")) and
+    ((.identity.os_installation_id // "") | test("^osinst:[0-9a-f]{64}$")) and
     .identity.role_binding_id == null and
     .safe_to_auto_execute == false and .side_effects_performed == false) and
   .[0].identity.os_installation_id != .[1].identity.os_installation_id
