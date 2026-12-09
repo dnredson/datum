@@ -10,6 +10,7 @@ The documentation is organized by meaning rather than by source-code directory:
 
 - **Concepts** explain what DATUM, the IoTinuum, and the D-Graph mean.
 - **Architecture** explains how the current components cooperate.
+- **Tutorials** provide practical workflows, including [local Mist and Fog discovery with Docker Compose](tutorials/docker-compose-discovery.md).
 - **Data Models** documents structures and fields implemented in Rust.
 - **API** maps the current dserver HTTP surface by domain.
 - **Reference** freezes terminology used across the project and records the visual identity.
