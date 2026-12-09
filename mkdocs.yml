@@ -36,6 +36,8 @@ nav:
       - Overview: architecture/overview.md
       - dserver: architecture/dserver.md
       - SmartSentinel: architecture/smartsentinel.md
+  - Tutorials:
+      - Local Mist and Fog discovery with Docker Compose: tutorials/docker-compose-discovery.md
   - Decisions (ADR):
       - Index: adr/README.md
       - ADR-0001 Canonical DATUM vocabulary: adr/ADR-0001-canonical-datum-vocabulary.md
